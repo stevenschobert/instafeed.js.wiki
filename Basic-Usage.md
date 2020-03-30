@@ -38,4 +38,4 @@ That's it! The most recent of your posted media will be displayed inside the `#i
 
 _@TODO: Instructions for other JS package managers, CDNs etc_
 
-**Next: [Customizing with options](Options-Reference)
+**Next: [Customizing with options](Options-Reference)**
