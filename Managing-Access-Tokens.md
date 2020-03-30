@@ -1,6 +1,6 @@
-The Instagram Basic Display API requires access tokens to be kept refreshed at least every 60 days. This means that Instafeed.js needs to be paired with a service which will keep your access token fresh - this is a small piece of software that runs on a server, periodically updating your token, and providing it to Instafeed.js in the browser.
+The Instagram Basic Display API requires access tokens be refreshed at least every 60 days. **You can't create a token and paste it into your Instafeed option anymore** - it will stop working when the token expires. Instafeed.js needs to be paired with a service which will keep your access token fresh. There are various ways to do this, depending on your skill level and environment.
 
-There are various ways to do this, depending on your skill level and environment.
+## Instagram Token Agent
 
 A free, set-and-forget option is [Instagram Token Agent](https://github.com/companionstudio/instagram-token-agent), an app which can be deployed to the Heroku hosting platform with a couple of clicks.
 
