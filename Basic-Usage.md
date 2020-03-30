@@ -7,7 +7,7 @@ Here's how to quickly add instafeed.js to your web page. This guide assumes:
 
 ## Simple HTML: 
 
-Add your `Instagram Token Agent's` script tag to your page:
+Add your Instagram Token Agent's script tag to your page:
 
 ```html
 <script src='https://(your-token-app-name).herokuapp.com/token.js'></script>
