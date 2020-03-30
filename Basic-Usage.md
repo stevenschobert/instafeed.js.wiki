@@ -22,14 +22,14 @@ Copy `instafeed.min.js` to your web server, and include a script tag in your pag
 Call Instafeed with your access token:
 
 ```html
+<div id="instafeed"></div>
+
 <script type="text/javascript">
     var feed = new Instafeed({
       accessToken: InstagramToken
     });
     feed.run();
 </script>
-
-<div id="instafeed"></div>
 ```
 
 That's it! The most recent of your posted media will be displayed inside the `#instafeed` div.
