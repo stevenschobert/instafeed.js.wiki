@@ -11,3 +11,5 @@ You'll also need to set up a Facebook app to get your initial access token:
 - Deploy the [Instagram Token Agent](https://github.com/companionstudio/instagram-token-agent) app, providing the starting token
 - Follow the token agent's instructions to make the token value available to Instafeed.js in your website.
 
+
+**Next: [Adding Instafeed.js to your web page](Basic-Usage)**
