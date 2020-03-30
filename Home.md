@@ -19,4 +19,6 @@ This wiki is currently the home for documentation and usage guides for version 2
 
 ### Demos and examples:
 
+ - **[Basic demonstations](Demos-and-Examples)**
+
 
