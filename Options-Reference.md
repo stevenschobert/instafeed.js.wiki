@@ -1,0 +1,1 @@
+# Instafeed.js v2 Options Reference
