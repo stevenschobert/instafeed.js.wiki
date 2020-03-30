@@ -42,3 +42,4 @@ These are the v1 options and their status in v2:
 | ~useHttp~ | Removed | All URLs are HTTPS only | 
 | ~userId~ | Removed | No longer supported by Basic Display API |
 
+See the full [v2 options reference](Options-Reference)
