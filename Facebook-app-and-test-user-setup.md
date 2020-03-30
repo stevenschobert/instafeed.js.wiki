@@ -5,4 +5,4 @@ To authorize Instafeed.js to fetch your media you'll need to create a Facebook a
 
 This token can be provided to a token agent such as [Instagram Token Agent](https://github.com/companionstudio/instagram-token-agent) or a service such as [instant-tokens.com](https://instant-tokens.com/).
 
-**Next: [Managing Access Tokens](Managing-Access-Tokens)
+**Next: [Managing Access Tokens](Managing-Access-Tokens)**
