@@ -3,7 +3,7 @@
 Here's how to quickly add instafeed.js to your web page. This guide assumes:
 
  - You have your [Facebook app](Managing-Access-Tokens) already, 
- - That you're using Instagram Token Agent and its simple script include
+ - That you're using [Instagram Token Agent](https://github.com/companionstudio/instagram-token-agent) and its simple script include
 
 ## Simple HTML: 
 
