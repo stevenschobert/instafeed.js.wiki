@@ -22,7 +22,7 @@ These are the v1 options and their status in v2:
 
 | Key  | Status  | Notes  |
 |---|---|---|
-| accessToken | Required, Updated | The accessToken from the Facebook App associated with the user. Needs to be retrieved from a token service. [More info](ManagingAccessTokens) |
+| accessToken | Required, Updated | The accessToken from the Facebook App associated with the user. Needs to be retrieved from a token service. [More info](Managing-Access-Tokens) |
 | after | Optional | Works as v1 | 
 | before | Optional | Works as v1 | 
 | ~clientId~ | Removed | Basic display API only supports getting the user's own media. |
