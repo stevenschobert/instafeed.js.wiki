@@ -34,7 +34,7 @@ These are the v1 options and their status in v2:
 | ~locationId~ | Removed | No longer supported by Basic Display API | 
 | mock | Optional | Works as v1 | 
 | ~resolution~ | Removed | A single image resolution is returned by the Basic Display API. This is generally high resolution - 1440px wide is typical. | 
-| sortBy | Optional, Updated | Sorting is performed in the browser, and only possible on Name and Timestamp  |
+| sortBy | Removed | Replaced by the new `sort` option, which uses a function. Sorting is performed in the browser.  |
 | success | Optional | Works as v1 | 
 | ~tagName~ | Removed | No longer supported by Basic Display API. Use `filter` instead | 
 | target | Optional | Either the ID name or the DOM element itself where you want to add the images to. |
