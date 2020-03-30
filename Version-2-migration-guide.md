@@ -14,7 +14,7 @@ v2 provides a much simpler service, but should still cater to the most common us
 
 ## Additional requirements:
 
- - An access token refresh service is required. See [Managing Access Tokens](ManagingAccessTokens) for more info.
+ - An access token refresh service is required. See [Managing Access Tokens](Managing-Access-Tokens) for more info.
 
 ## Comparison of options between v1 and v2:
 
