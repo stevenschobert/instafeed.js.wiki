@@ -1,8 +1,8 @@
 # Migrating from v1 (legacy API) to v2 (basic display API)
 
-Quite a few things have changed with the switch to Instagram's new API. The amount of information the new API provides about images and videos is greatly reduced. As a result, some options in v1 are no longer available in v2. 
+Quite a few things have changed with the switch to Instagram's new API. The amount of information the new API provides about images and videos is greatly reduced. This is great thing for privacy, but as a result some options in v1 are no longer available in v2. 
 
-v2 provides a much simpler service, but should still cater to the most common use-case for Instafeed: embedding my most recent Instagram posts on my website.
+v2 provides a much simpler service, but should still cater to the most common use-case for Instafeed: embedding your most recent Instagram posts on your website.
 
 ## Key Changes:
 
@@ -15,6 +15,15 @@ v2 provides a much simpler service, but should still cater to the most common us
 ## Additional requirements:
 
  - An access token refresh service is required. See [Managing Access Tokens](Managing-Access-Tokens) for more info.
+
+## Migrating, Step by Step
+
+Assuming you have a simple Instafeed implementation (a single user's most recent images), follow these steps to update to v2.
+
+ 1. [Setup your Facebook app](https://github.com/stevenschobert/instafeed.js/wiki/Facebook-app-and-test-user-setup)
+ 2. [Set up the token agent](https://github.com/stevenschobert/instafeed.js/wiki/Managing-Access-Tokens) and include the script on your web page, before the Instafeed script.
+ 3. Update instafeed.js on your website. Current release is `v2.0.0rc1` _This process varies depending on how you have included the script initially_.
+ 4. Review and update your Instafeed options. See below for which options have been changed or removed.
 
 ## Comparison of options between v1 and v2:
 
