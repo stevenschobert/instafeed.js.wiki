@@ -14,6 +14,8 @@ You can use the following templating tags:
 - `{{type}}` One of either `image`, `video`, and `album`
 - `{{link}}` The URL of the post on Instagram
 
+## Accessing the Instagram API response
+
 The [raw data object](https://developers.facebook.com/docs/instagram-basic-display-api/reference/media/) returned by Instagram, plus any attributes you add using the `transform` function are accessible via the `model` tag. eg: `{{model.id}}` returns the post's ID. 
 
 The fields currently available are:
