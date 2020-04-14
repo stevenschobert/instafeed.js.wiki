@@ -14,4 +14,15 @@ You can use the following templating tags:
 - `{{type}}` One of either `image`, `video`, and `album`
 - `{{link}}` The URL of the post on Instagram
 
-You can also access any other attributes in the data, including any you add using the `transform` function, via the `model`. eg: `{{model.id}}` returns the post's ID.
+The [raw data object](https://developers.facebook.com/docs/instagram-basic-display-api/reference/media/) returned by Instagram, plus any attributes you add using the `transform` function are accessible via the `model` tag. eg: `{{model.id}}` returns the post's ID. 
+
+The fields currently available are:
+
+ - `caption`: The Media's caption text. Not returnable for Media in albums.
+ - `id`: The Media's ID.
+ - `media_type`: The Media's type. Can be IMAGE, VIDEO, or CAROUSEL_ALBUM.
+ - `media_url`: The Media's URL.
+ - `permalink`: The Media's permanent URL.
+ - `thumbnail_url`: The Media's thumbnail image URL. Only available on VIDEO Media.
+ - `timestamp`: The Media's publish date in ISO 8601 format.
+ - `username`: The Media owner's username.
