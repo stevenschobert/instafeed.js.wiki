@@ -13,6 +13,6 @@
 | `sort` | `null` | Function | A custom function to sort the media, rather than the default 'most recent' sorting|
 | `success` | `null` | Function | A callback function called when Instagram API has returned valid data, before any transforming or rendering is done. |
 | `target` | `'instafeed'` | String, DOM Element | Either the ID or the DOM element itself where you want to add the images. |
-| `template` | `'<a href="{{link}}"><img title="{{caption}}" src="{{image}}" /></a>'` | String | A mustache template used to produce HTML for the document. |
+| `template` | `'<a href="{{link}}"><img title="{{caption}}" src="{{image}}" /></a>'` | String | A mustache template used to produce HTML for the document. See [Templating](Templating).|
 | `templateBoundaries` | `['{{','}}']` | Array | The starting and ending delimiters for your templating format |
-| `transform` | `null` | Function | A function used to transform the image data before it is rendered. |
+| `transform` | `null` | Function | A function used to transform the image data before it is rendered. See [Data Transformations](Data-Transformations).|
