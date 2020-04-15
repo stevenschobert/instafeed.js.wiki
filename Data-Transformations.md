@@ -2,7 +2,7 @@ The `transform` option is a powerful way to control the image data returned by I
 
 The `transform` option accepts a function. That function will be applied to each item in the set returned by Instagram. The return value of the function will replace the item in the set.
 
-## Example
+## Example:
 
 Here's a function which formats the `timestamp` attribute to something friendlier:
 
