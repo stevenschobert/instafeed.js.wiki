@@ -32,7 +32,7 @@ var feed = new Instafeed({
 
 `Transform` is applied _before_ `filter`, `sort` and `limit`. This allows you to filter or sort based on your transformed items if you need to.
 
-### Changes from v1
+## Changes from v1
 
 Instafeed v1 provided a `filter` option which was often used as an 'unofficial' `transform`. While `filter` still exists, it's better to use `transform` when you want to modify your item data.
 
