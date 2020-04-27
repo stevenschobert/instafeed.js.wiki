@@ -4,7 +4,7 @@
 | `accessTokenTimeout` | `5000` | Number | If you pass a function to `accessToken`, how long to wait for a response. |
 | `after` | `null` | Function | A callback function called when images have been added to the page. | 
 | `apiTimeout` | `5000` | Number | How long to wait for a response from the Instagram API |
-| `debug` | `false` | Boolean | Set to `true` to log debugging information to the browser console |
+| `debug` | `false` | Boolean | Set to `true` to log debugging information to the console |
 | `error` | `null` | Function |  A callback function called when an error occurs during processing.  |
 | `filter` | `null` | Function | A function used to exclude images from your results. The function will be given the image data as an argument, and expects the function to return a boolean. |
 | `limit` | `null` | Number | Display a maximum of this many posts | 
